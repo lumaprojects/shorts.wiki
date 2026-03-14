@@ -23,11 +23,11 @@ Each object represents a single short.
 
 `"uploader"` is the Display Name for the person who uploaded the short. Example `"uploader": "Owen Tech Gaming"`
 
-`"username"` is the internal field to tell who uploaded it. It can be used for a profile function if you do `https://lumaprojects.github.io/shorts/profiles/USERNAMEHERE.json`. A example link is `https://lumaprojects.github.io/shorts/profiles/owentechgaming.json`. An example from the JSON is `"username": "owentechgaming"`
+`"username"` is the internal field to tell who uploaded it. It can be used for a profile function if you do `https://lumaprojects.github.io/shorts/profiles/USERNAMEHERE.json`. An example link is `https://lumaprojects.github.io/shorts/profiles/owentechgaming.json`. An example from the JSON is `"username": "owentechgaming"`
 
 `"avatarUrl"` is a link to the profile picture of the uploader. Clients can display this next to the username.
 
-`"thumbUrl"` is the link to the thumbnail of the short. It can be used for a profile function in the client you make. What it can be used for is 
+`"thumbUrl"` is the link to the thumbnail of the short. It can be used for a profile function in the client you make. Common uses include:
 * Video Cards
 * Feed Previews
 * Profile Pages
