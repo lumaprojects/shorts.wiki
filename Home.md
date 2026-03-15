@@ -1,1 +1,1 @@
-Welcome to the Luma Shorts Wiki!
+Welcome to the Luma Shorts Wiki! Here you can find all of the information you need about the Luma Shorts API.
