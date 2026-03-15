@@ -1,4 +1,4 @@
-# Luma Shorts Feed API
+# Luma Shorts Feed API V1
 
 So, you want to create a client for Luma Shorts right? Great! The V1 API for the feed is found at [https://lumaprojects.github.io/shorts/feed.json](https://lumaprojects.github.io/shorts/feed.json)
 
