@@ -1,6 +1,9 @@
-# Luma Shorts Feed API V1
+So, you want to create a client for Luma Shorts right? Great!
 
-So, you want to create a client for Luma Shorts right? Great! The V1 API for the feed is found at [https://lumaprojects.github.io/shorts/feed.json](https://lumaprojects.github.io/shorts/feed.json)
+# Luma Shorts API V1
+
+## Feed API
+The V1 API for the feed is found at [https://lumaprojects.github.io/shorts/feed.json](https://lumaprojects.github.io/shorts/feed.json)
 
 An example of the feed output is
 `{
@@ -31,3 +34,25 @@ Each object represents a single short.
 * Video Cards
 * Feed Previews
 * Profile Pages
+
+## Profile API
+You can find profile information at https://lumaprojects.github.io/shorts/profiles/username.json
+
+An example profile output is
+`{
+  "username": "exampleusername",
+  "displayName": "Example Display Name",
+  "about": "An example of a profile",
+  "avatarUrl": "https://example.com/pfp.jpg"
+}`
+
+`"displayName"` is the Display Name for the person who uploaded the short. Example `"displayName": "Owen Tech Gaming"`
+
+`"username"` is the internal field to tell who uploaded it.
+
+`"avatarUrl"` is a link to the profile picture of the uploader.
+
+`"about"` is the bio of a uploader.
+
+
+
